@@ -1,6 +1,6 @@
 # Official-source monitor — latest snapshot
 
-**Generated:** 2026-09-04T04:42:37.631Z  
+**Generated:** 2026-11-30T08:20:31.744Z  
 **Purpose:** detect changes in selected primary sources that may warrant research updates.  
 **Status:** machine-generated review input; it is not a research conclusion, endorsement, legal analysis, or automatic amendment to project doctrine.
 
@@ -12,9 +12,9 @@ A scheduled workflow creates a draft pull request only when this snapshot change
 
 | Source | HTTP status | Resolved title/link | ETag | Last-Modified | Normalized body hash |
 |---|---:|---|---|---|---|
-| mcp-specification | 200 | [Specification - Model Context Protocol](https://modelcontextprotocol.io/specification/2025-06-18) | — | — | `c9cc7c564682305c` |
-| a2a-specification | 200 | [Overview - A2A Protocol](https://a2a-protocol.org/latest/specification/) | W/"6a968c05-96afe" | Tue, 01 Sep 2026 08:25:41 GMT | `84f7a3b0ff1ad02a` |
-| ucp-announcements | 200 | [Announcements - Universal Commerce Protocol (UCP)](https://ucp.dev/documentation/announcements/) | W/"6a9091b6-b68c" | Thu, 27 Aug 2026 19:36:22 GMT | `b6180f35b4f2243d` |
+| mcp-specification | 200 | [Specification - Model Context Protocol](https://modelcontextprotocol.io/specification/2025-06-18) | — | Sun, 29 Nov 2026 19:15:14 GMT | `a6f36ec22a7c2e17` |
+| a2a-specification | 200 | [Overview - A2A Protocol](https://a2a-protocol.org/latest/specification/) | W/"6b0d1563-98afc" | Mon, 30 Nov 2026 06:19:15 GMT | `7e9b014f8a4a9891` |
+| ucp-announcements | 200 | [Announcements - Universal Commerce Protocol (UCP)](https://ucp.dev/documentation/announcements/) | W/"6b09bbc2-dfb3" | Fri, 27 Nov 2026 17:20:02 GMT | `a9f18a43ee89df6a` |
 | eu-ai-act | 202 | [EU AI Act — official text](https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en) | — | — | `e3b0c44298fc1c14` |
 
 ## Monitored sources
